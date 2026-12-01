@@ -18,3 +18,9 @@ The Hospital Appointment Booking System allows patients to search doctors by spe
 
 ## Project Objective
 To simplify hospital appointment management by providing an easy-to-use platform for patients, doctors, and administrators.
+
+## Doctor Search Feature
+
+- Patients can search doctors by name.
+- Patients can filter doctors by specialization.
+- Patients can view doctor details and availability.
